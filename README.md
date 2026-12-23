@@ -1,23 +1,48 @@
 # OpenCollections
 
-精选 Agent Skills 与开源工具集合。
+结构化、可溯源、面向 Agent 协作治理的开源 Skills 与 AI 资产集合。
 
-## Skills
+> 仓库分类治理规范与入库流程见 [AGENTS.md](./AGENTS.md) 及 [skills/AGENTS.md](./skills/AGENTS.md)；机器可读索引见 [catalog.json](./catalog.json)。
 
-| Skill | Identifier | Version | Source | Description |
-| --- | --- | --- | --- | --- |
-| [generative-tool](./skills/generative-tool-bycoraldesign/SKILL.md) | `generative-tool-bycoraldesign` | `0.1.1` | RedSkill | Build single-file HTML generative art tools (pattern generators, dot matrix, arc patterns, orb rings, particle systems) with a consistent instrument-panel UI. |
+## 分类导航
 
-## Directory Structure
+| 分类目录 | 领域说明 | 已收录数 | 入口 |
+| --- | --- | ---: | --- |
+| `creative-design` | 创意生成、视觉工具、UI/动效与交互设计 | 1 | [查看目录](./skills/creative-design/README.md) |
+| `engineering` | 软件工程、代码开发、逆向调试、测试与运维 | 0 | [查看目录](./skills/engineering/README.md) |
+| `research-analysis` | 信息检索、文献/竞品调研与数据分析 | 0 | [查看目录](./skills/research-analysis/README.md) |
+| `productivity-ops` | 办公效率、知识管理与自动化工作流 | 0 | [查看目录](./skills/productivity-ops/README.md) |
+| `career-growth` | 求职面试、简历辅导与个人成长 | 0 | [查看目录](./skills/career-growth/README.md) |
+| `meta-governance` | 技能商店、路由调度与 Agent/仓库治理 | 0 | [查看目录](./skills/meta-governance/README.md) |
+
+## 已收录技能清单
+
+| Skill | Identifier | Category | Version | Source | Description |
+| --- | --- | --- | --- | --- | --- |
+| [generative-tool](./skills/creative-design/generative-tool-bycoraldesign/SKILL.md) | `generative-tool-bycoraldesign` | `creative-design` | `0.1.1` | RedSkill | Build single-file HTML generative art tools (pattern generators, dot matrix, arc patterns, orb rings, particle systems) with a consistent instrument-panel UI. |
+
+## 仓库目录结构
 
 ```text
 OpenCollections/
+├── AGENTS.md
 ├── README.md
+├── catalog.json
 └── skills/
-    └── generative-tool-bycoraldesign/
-        └── SKILL.md
+    ├── AGENTS.md
+    ├── creative-design/
+    │   ├── README.md
+    │   └── generative-tool-bycoraldesign/
+    │       ├── SKILL.md
+    │       └── SOURCE.json
+    ├── engineering/
+    │   └── README.md
+    ├── research-analysis/
+    │   └── README.md
+    ├── productivity-ops/
+    │   └── README.md
+    ├── career-growth/
+    │   └── README.md
+    └── meta-governance/
+        └── README.md
 ```
-
-## Notes
-
-- `generative-tool-bycoraldesign@0.1.1` extracted from RedSkill (`sha256: 86a073db7bbc46c2e56f5bb45bd4cdc5ae0bea8bf76992910f61070cca07ab03`, original archive entry: `视觉生成器SKILL/SKILL.md`).

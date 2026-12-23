@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "repository": "reynold-hu/OpenCollections",
+  "updated_at": "2026-12-23",
+  "categories": [
+    {
+      "id": "creative-design",
+      "title": "Creative & Visual Design",
+      "description": "生成艺术、视觉工具、UI/海报/动效与音视频创意设计"
+    },
+    {
+      "id": "engineering",
+      "title": "Software Engineering",
+      "description": "编码实现、系统架构、逆向调试、测试与运维工程"
+    },
+    {
+      "id": "research-analysis",
+      "title": "Research & Analysis",
+      "description": "信息检索、文献/竞品调研、数据分析与可视化洞察"
+    },
+    {
+      "id": "productivity-ops",
+      "title": "Productivity & Ops",
+      "description": "办公效率、文档协作、知识管理与自动化工作流"
+    },
+    {
+      "id": "career-growth",
+      "title": "Career & Growth",
+      "description": "求职面试、简历优化、职业辅导与个人成长"
+    },
+    {
+      "id": "meta-governance",
+      "title": "Meta & Governance",
+      "description": "技能商店、多 Agent 协作、规则配置与仓库治理"
+    }
+  ],
+  "skills": [
+    {
+      "identifier": "generative-tool-bycoraldesign",
+      "name": "generative-tool",
+      "category": "creative-design",
+      "path": "skills/creative-design/generative-tool-bycoraldesign/SKILL.md",
+      "version": "0.1.1",
+      "source": "redskill",
+      "sha256": "86a073db7bbc46c2e56f5bb45bd4cdc5ae0bea8bf76992910f61070cca07ab03",
+      "tags": [
+        "generative-art",
+        "html",
+        "canvas",
+        "creative-coding",
+        "visual-tool",
+        "audio-reactive"
+      ],
+      "summary": "Build single-file HTML generative art tools (pattern generators, dot matrix, arc patterns, orb rings, particle systems) with a consistent instrument-panel UI."
+    }
+  ]
+}

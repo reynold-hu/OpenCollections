@@ -1,0 +1,19 @@
+{
+  "identifier": "generative-tool-bycoraldesign",
+  "name": "generative-tool",
+  "category": "creative-design",
+  "version": "0.1.1",
+  "source": "redskill",
+  "sha256": "86a073db7bbc46c2e56f5bb45bd4cdc5ae0bea8bf76992910f61070cca07ab03",
+  "archive_entry": "视觉生成器SKILL/SKILL.md",
+  "extracted_at": "2026-12-23",
+  "tags": [
+    "generative-art",
+    "html",
+    "canvas",
+    "creative-coding",
+    "visual-tool",
+    "audio-reactive"
+  ],
+  "notes": "原始 RedSkill 0.1.1 压缩包仅包含 视觉生成器SKILL/SKILL.md，未附带正文中提及的 references/code-patterns.md；入库时已按 skills/AGENTS.md 规则扁平化至根目录。"
+}
