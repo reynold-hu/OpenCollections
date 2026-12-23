@@ -36,6 +36,24 @@
   ],
   "skills": [
     {
+      "identifier": "design-director",
+      "name": "design-director",
+      "category": "creative-design",
+      "path": "skills/creative-design/design-director/SKILL.md",
+      "version": "1.0.0",
+      "source": "redskill",
+      "sha256": "78de20da8bd2d75192215846d7814bb755bf055b1a497718971aa427b52881f8",
+      "tags": [
+        "design-direction",
+        "visual-design",
+        "typography",
+        "ui-ux",
+        "presentations",
+        "dashboards"
+      ],
+      "summary": "Applies professional design thinking to every visual output (presentations, dashboards, HTML pages, reports, PDFs, data visualizations, UI mockups) via a silent interrogation and elevation workflow."
+    },
+    {
       "identifier": "generative-tool-bycoraldesign",
       "name": "generative-tool",
       "category": "creative-design",

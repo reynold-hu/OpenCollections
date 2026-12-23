@@ -8,7 +8,7 @@
 
 | 分类目录 | 领域说明 | 已收录数 | 入口 |
 | --- | --- | ---: | --- |
-| `creative-design` | 创意生成、视觉工具、UI/动效与交互设计 | 1 | [查看目录](./skills/creative-design/README.md) |
+| `creative-design` | 创意生成、视觉工具、UI/动效与交互设计 | 2 | [查看目录](./skills/creative-design/README.md) |
 | `engineering` | 软件工程、代码开发、逆向调试、测试与运维 | 0 | [查看目录](./skills/engineering/README.md) |
 | `research-analysis` | 信息检索、文献/竞品调研与数据分析 | 0 | [查看目录](./skills/research-analysis/README.md) |
 | `productivity-ops` | 办公效率、知识管理与自动化工作流 | 0 | [查看目录](./skills/productivity-ops/README.md) |
@@ -19,6 +19,7 @@
 
 | Skill | Identifier | Category | Version | Source | Description |
 | --- | --- | --- | --- | --- | --- |
+| [design-director](./skills/creative-design/design-director/SKILL.md) | `design-director` | `creative-design` | `1.0.0` | RedSkill | Applies professional design thinking to every visual output (presentations, dashboards, HTML pages, reports, PDFs, UI mockups) via a 5-step silent elevation process. |
 | [generative-tool](./skills/creative-design/generative-tool-bycoraldesign/SKILL.md) | `generative-tool-bycoraldesign` | `creative-design` | `0.1.1` | RedSkill | Build single-file HTML generative art tools (pattern generators, dot matrix, arc patterns, orb rings, particle systems) with a consistent instrument-panel UI. |
 
 ## 仓库目录结构
@@ -32,6 +33,10 @@ OpenCollections/
     ├── AGENTS.md
     ├── creative-design/
     │   ├── README.md
+    │   ├── design-director/
+    │   │   ├── SKILL.md
+    │   │   ├── SOURCE.json
+    │   │   └── references/
     │   └── generative-tool-bycoraldesign/
     │       ├── SKILL.md
     │       └── SOURCE.json

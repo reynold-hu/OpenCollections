@@ -8,4 +8,5 @@
 
 | Skill | Identifier | Version | Source | Summary |
 | --- | --- | --- | --- | --- |
+| [design-director](./design-director/SKILL.md) | `design-director` | `1.0.0` | RedSkill | Applies professional design thinking to every visual output (slides, dashboards, HTML, reports, UI mockups) via a 5-step silent elevation process. |
 | [generative-tool](./generative-tool-bycoraldesign/SKILL.md) | `generative-tool-bycoraldesign` | `0.1.1` | RedSkill | Build single-file HTML generative art tools with a consistent instrument-panel UI. |

@@ -1,0 +1,19 @@
+{
+  "identifier": "design-director",
+  "name": "design-director",
+  "category": "creative-design",
+  "version": "1.0.0",
+  "source": "redskill",
+  "sha256": "78de20da8bd2d75192215846d7814bb755bf055b1a497718971aa427b52881f8",
+  "archive_entry": "SKILL.md",
+  "extracted_at": "2026-12-23",
+  "tags": [
+    "design-direction",
+    "visual-design",
+    "typography",
+    "ui-ux",
+    "presentations",
+    "dashboards"
+  ],
+  "notes": "原始 RedSkill 1.0.0 压缩包包含 SKILL.md 及 5 份参考文档（原平铺在包根目录）；因 SKILL.md 内部按 references/*.md 引用，入库时已按 SKILL.md 路径及 skills/AGENTS.md 规范将 5 份参考文档归位至 references/ 子目录。"
+}
