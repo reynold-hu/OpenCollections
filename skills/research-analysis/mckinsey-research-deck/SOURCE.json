@@ -1,0 +1,20 @@
+{
+  "identifier": "mckinsey-research-deck",
+  "name": "mckinsey-deck",
+  "category": "research-analysis",
+  "version": "1.0.0",
+  "source": "redskill",
+  "upstream_repo": "https://github.com/norahe0304-art/30x-mckinsey-research-deck",
+  "sha256": "c6acd6749e58f31e9b2b3e43dfd43a347f283f0c334c2dba052f03189dac2ef1",
+  "archive_entry": "SKILL.md",
+  "extracted_at": "2026-12-23",
+  "tags": [
+    "market-research",
+    "mckinsey",
+    "consulting-deck",
+    "competitive-analysis",
+    "market-sizing",
+    "html-pdf"
+  ],
+  "notes": "原始 RedSkill 1.0.0 压缩包将所有文件平铺在根目录，且因平台仅支持 .md/.txt 上传将渲染引擎临时命名为 deck_engine.py.txt。入库时按包内 上传说明-INSTALL.md、SKILL.md 及 skills/AGENTS.md 规范：已将 deck_engine.py.txt 还原为 assets/deck_engine.py，并将 4 份参考文档（design-system.md、image-handoff.md、methodology.md、qc-checklist.md）归位至 references/ 子目录。"
+}

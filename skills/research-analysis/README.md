@@ -6,4 +6,6 @@
 
 ## 已收录技能
 
-> 暂未收录技能。新增时请按 [../AGENTS.md](../AGENTS.md) 放置于 `skills/research-analysis/<slug>/`。
+| Skill | Identifier | Version | Source | Summary |
+| --- | --- | --- | --- | --- |
+| [mckinsey-deck](./mckinsey-research-deck/SKILL.md) | `mckinsey-research-deck` | `1.0.0` | RedSkill | Turn market research or content into a 1280×720 McKinsey-style HTML presentation and print-clean PDF with methodology, adversarial QC, and canonical `deck_engine.py`. |

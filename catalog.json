@@ -70,6 +70,24 @@
         "audio-reactive"
       ],
       "summary": "Build single-file HTML generative art tools (pattern generators, dot matrix, arc patterns, orb rings, particle systems) with a consistent instrument-panel UI."
+    },
+    {
+      "identifier": "mckinsey-research-deck",
+      "name": "mckinsey-deck",
+      "category": "research-analysis",
+      "path": "skills/research-analysis/mckinsey-research-deck/SKILL.md",
+      "version": "1.0.0",
+      "source": "redskill",
+      "sha256": "c6acd6749e58f31e9b2b3e43dfd43a347f283f0c334c2dba052f03189dac2ef1",
+      "tags": [
+        "market-research",
+        "mckinsey",
+        "consulting-deck",
+        "competitive-analysis",
+        "market-sizing",
+        "html-pdf"
+      ],
+      "summary": "Turn market research or structured content into a 1280×720 McKinsey-style page-turning HTML presentation and print-clean PDF via canonical deck_engine.py and consulting research methodology."
     }
   ]
 }
